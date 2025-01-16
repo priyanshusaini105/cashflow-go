@@ -23,3 +23,4 @@ func Logger(inner http.Handler) http.Handler {
 }
 // Enhanced middleware
 // Enhanced middleware
+// Logging improvements
