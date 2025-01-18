@@ -66,3 +66,4 @@ func (s *SQLStore) Close() error {
 }
 // Enhanced store operations
 // Enhanced store operations
+// Database operations
