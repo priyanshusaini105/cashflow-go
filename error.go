@@ -32,3 +32,4 @@ func CreateErrorNotFound(message string) ErrorJSON {
 }
 // Improved error handling
 // Improved error handling
+// Error types
