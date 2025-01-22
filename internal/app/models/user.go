@@ -13,3 +13,4 @@ type User struct {
 // Additional model fields
 // User validation
 // Profile fields
+// User validation
