@@ -14,3 +14,4 @@ type User struct {
 // User validation
 // Profile fields
 // User validation
+// Profile fields
