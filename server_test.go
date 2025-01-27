@@ -160,3 +160,4 @@ func assertError(t *testing.T, got, want ErrorJSON) {
 // Test cases
 // Error testing
 // Test cases
+// Error testing
