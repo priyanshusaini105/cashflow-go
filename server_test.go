@@ -158,3 +158,4 @@ func assertError(t *testing.T, got, want ErrorJSON) {
 // Test cases for API
 // More test coverage
 // Test cases
+// Error testing
