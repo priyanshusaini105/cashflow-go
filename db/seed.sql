@@ -18,3 +18,4 @@ INSERT INTO "users"
 -- Seed data
 -- Schema
 -- Sample data
+-- Schema
