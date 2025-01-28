@@ -16,3 +16,4 @@ INSERT INTO "users"
 -- Seed data
 -- Migration files
 -- Seed data
+-- Schema
