@@ -19,3 +19,4 @@ INSERT INTO "users"
 -- Schema
 -- Sample data
 -- Schema
+-- Sample data
