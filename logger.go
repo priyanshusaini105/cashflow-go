@@ -26,3 +26,4 @@ func Logger(inner http.Handler) http.Handler {
 // Enhanced logging
 // Log rotation
 // Enhanced logs
+// Rotation
