@@ -4,3 +4,4 @@ go build
 ./expense-tracker
 // Runtime scripts
 // Runtime scripts
+// Scripts
