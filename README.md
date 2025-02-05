@@ -152,3 +152,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 // Final release prep
 // Documentation updates
 // Final release prep
+// API docs
